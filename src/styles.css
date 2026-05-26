@@ -1,1 +1,9 @@
-/* You can add global styles to this file, and also import other style files */
+/* colores de mi paleta */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(180deg, #0d1b2a, #02b4e2);
+    min-height: 100vh;
+    color: #eaeaea;
+    margin: 0;
+    padding: 20px;
+}

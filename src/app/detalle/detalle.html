@@ -1,0 +1,52 @@
+<button id="btn-regresar" (click)="regresar()">← Regresar</button>
+
+@if (poke) {
+    <div id="datos" class="tipo-{{getTipo()}}">
+
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <h2>{{poke.name}} #{{poke.id}}</h2>
+            <button (click)="reproducirSonido()">♪ Escuchar cry</button>
+        </div>
+
+        <img src="{{poke.sprites.front_default}}" alt="{{poke.name}}">
+        <br>
+
+        <b>Tipo:</b> {{tipos}} <br>
+        <b>Altura:</b> {{poke.height / 10}} m &nbsp;
+        <b>Peso:</b> {{poke.weight / 10}} kg <br>
+
+        <b>Habilidades:</b>
+        @for (a of poke.abilities; track a) {
+            {{a.ability.name}}
+        }
+        <br><br>
+
+        <i>{{descripcion}}</i>
+
+        <h3>Estadísticas</h3>
+        @for (s of poke.stats; track s) {
+            {{s.stat.name}}: {{s.base_stat}} <br>
+        }
+
+        <h3>Evoluciones</h3>
+        <div id="evoluciones">
+            @for (evo of evoluciones; track evo.id; let i = $index) {
+                @if (i > 0) {
+                    <span class="flecha">→</span>
+                }
+                <div class="evo-carta" (click)="irADetalle(evo.name)">
+                    <img src="{{evo.sprites.front_default}}">
+                    <span>{{evo.name}}</span>
+                </div>
+            }
+        </div>
+
+        <h3>Galería</h3>
+        <div id="galeria">
+            @for (img of galeriaImagenes; track img) {
+                <img src="{{img}}">
+            }
+        </div>
+
+    </div>
+}

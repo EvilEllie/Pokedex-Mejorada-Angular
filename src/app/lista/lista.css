@@ -1,0 +1,60 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(180deg, #0d1b2a, #02b4e2);
+    min-height: 100vh;
+    color: #eaeaea;
+    margin: 0;
+    padding: 20px;
+}
+
+#logo {
+    display: block;
+    margin: 40px auto 20px;
+    width: 280px;
+}
+
+#cartas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.carta {
+    border: 3px solid;
+    border-radius: 14px;
+    padding: 16px;
+    width: 350px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.carta:hover {
+    transform: scale(1.06);
+}
+
+.carta img {
+    width: 150px;
+    height: 150px;
+}
+
+.carta .nombre {
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: capitalize;
+    margin-top: 8px;
+    color: #eaeaea;
+}
+
+.carta .tipo {
+    font-size: 12px;
+    color: #7ecfcf;
+    margin-top: 4px;
+}
+
+.tipo-water    { border-color: #4fc3f7; background-color: #0d1e2d; }
+.tipo-electric { border-color: #ffd54f; background-color: #2a2000; }
+.tipo-psychic  { border-color: #ff80ab; background-color: #2d0a1a; }
+.tipo-dark     { border-color: #8d6e63; background-color: #1a1210; }
+.tipo-normal   { border-color: #eeeeee; background-color: #222222; }

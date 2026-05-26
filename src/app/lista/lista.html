@@ -1,0 +1,13 @@
+<div id="lista">
+    <img src="logo.png" id="logo" alt="Pokemon">
+
+    <div id="cartas">
+        @for (poke of pokemons; track poke.id) {
+            <div class="carta tipo-{{getTipo(poke)}}" (click)="irADetalle(poke.name)">
+                <img src="{{poke.sprites.front_default}}" alt="{{poke.name}}">
+                <div class="nombre">{{poke.name}}</div>
+                <div class="tipo">{{getTipo(poke)}}</div>
+            </div>
+        }
+    </div>
+</div>
